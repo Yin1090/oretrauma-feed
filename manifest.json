@@ -1,0 +1,898 @@
+{
+  "schema_version": 1,
+  "feed_version": "2026.12.26.0307",
+  "updated_at": "2026-12-25T20:07:12.5603453Z",
+  "app_version": "3.2.0",
+  "apk_download_url": "",
+  "changelog": [
+    "Kho dữ liệu đã mã hóa 2 tầng CHMR2 (App-Bound) + khóa xuất bản dịch CHMV1 (Argon2id)."
+  ],
+  "library_sha256": "4519b24ae1268fb063b981997136c381863050eed1196d1142c5e508f4f46b99",
+  "total_bytes": 10139618,
+  "files": [
+    {
+      "path": "library.json",
+      "sha256": "4519b24ae1268fb063b981997136c381863050eed1196d1142c5e508f4f46b99",
+      "size": 37169,
+      "kind": "library"
+    },
+    {
+      "path": "assets/vol1/cover.jpg",
+      "sha256": "234d7c3b709fcbd54c16f5bef651298d7e1e22fe87214c14081dfa384e2e08b0",
+      "size": 777523,
+      "kind": "asset",
+      "volume": 1
+    },
+    {
+      "path": "books/vol1/chapters/ep001.json",
+      "sha256": "ca56b9adc1213892498d3c070f8e94f17a3b7429b399a11aaaa673f1f5ab54ac",
+      "size": 24473,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep001"
+    },
+    {
+      "path": "books/vol1/chapters/ep002.json",
+      "sha256": "6d0183286ff138205d35f0d54fc85637c02dafdef6b579049607d988c6cd9a55",
+      "size": 44726,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep002"
+    },
+    {
+      "path": "books/vol1/chapters/ep003.json",
+      "sha256": "aa6a03372e82b78cf325c360ee49200eca611f09bbcef296896d66f18f8e8f4d",
+      "size": 35840,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep003"
+    },
+    {
+      "path": "books/vol1/chapters/ep004.json",
+      "sha256": "2b6836c9d6f2d6d28cf4812b8b6c513bae71ce380adf62ab7ed4b6b7636bf0ae",
+      "size": 43399,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep004"
+    },
+    {
+      "path": "books/vol1/chapters/ep005.json",
+      "sha256": "2a6f3c34d9add111f125c9501e9fee829582e9f4aa625df10075682e02bd4722",
+      "size": 43143,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep005"
+    },
+    {
+      "path": "books/vol1/chapters/ep006.json",
+      "sha256": "acb213fe6adf11c28c98d756f812811046e85ab599e4dee5b63d431714cf1eaf",
+      "size": 55629,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep006"
+    },
+    {
+      "path": "books/vol1/chapters/ep007.json",
+      "sha256": "b33e2d9e6a6bff3fcec8917b9b21e8a89ae2a6e47e43e543aeeee29677e3b10f",
+      "size": 65748,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep007"
+    },
+    {
+      "path": "books/vol1/chapters/ep008.json",
+      "sha256": "8818fa60732e5916dc86ac000931887255daa7b9106f5a30a412f00375f901d6",
+      "size": 61770,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep008"
+    },
+    {
+      "path": "books/vol1/chapters/ep009.json",
+      "sha256": "3f0b192b416d3770e97a3e6920ce33d21815b57e19f7772288fd92e0751e2b6b",
+      "size": 67363,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep009"
+    },
+    {
+      "path": "books/vol1/chapters/ep010.json",
+      "sha256": "3444c9a69abd97b99a82412b203a95d328ffefcbd73fceec3b3ff2359732f34d",
+      "size": 51938,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep010"
+    },
+    {
+      "path": "books/vol1/meta.json",
+      "sha256": "8ccd2f00e1dea7430e3471ce43239b63bda0ebdc11b3122a6aeb21ae3e83b545",
+      "size": 3467,
+      "kind": "meta",
+      "volume": 1
+    },
+    {
+      "path": "assets/vol2/cover.jpg",
+      "sha256": "0ad95330b204d3be316a679d67c857d4d659f25bc90fae86a731811f44d1b2a8",
+      "size": 778951,
+      "kind": "asset",
+      "volume": 2
+    },
+    {
+      "path": "books/vol2/chapters/ep011.json",
+      "sha256": "bf87b561da572f00e9d60e9015d0478a1842e8377bbf39fd6e06af0e7abef248",
+      "size": 66540,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep011"
+    },
+    {
+      "path": "books/vol2/chapters/ep012.json",
+      "sha256": "dcd6d6e35db96814102055c2c650f67f6bf18843283b220ca52d4c1ea804ec1e",
+      "size": 71086,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep012"
+    },
+    {
+      "path": "books/vol2/chapters/ep013.json",
+      "sha256": "49f1b81c3b38b659694c42ba0c09218ec5dba4aeeb1f9de94cdde206216a3d0d",
+      "size": 48766,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep013"
+    },
+    {
+      "path": "books/vol2/chapters/ep014.json",
+      "sha256": "07b0d3f841759da9e61bab90b0be9fd01c78a7fc463607f716b83987da4ea07e",
+      "size": 62041,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep014"
+    },
+    {
+      "path": "books/vol2/chapters/ep015.json",
+      "sha256": "5e0da7714d5a2d81024e1da9c23798b4df419cc88ced4711999ba4a6b961c331",
+      "size": 72806,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep015"
+    },
+    {
+      "path": "books/vol2/chapters/ep016.json",
+      "sha256": "165205d2d3306f5833cb744b5273e47f6f3907e8d3a75da798e566050c65bff6",
+      "size": 79665,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep016"
+    },
+    {
+      "path": "books/vol2/chapters/ep017.json",
+      "sha256": "20e4a22bcd56404dd3923546349408602854ddb481931b736cbdb50a4a06a707",
+      "size": 58311,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep017"
+    },
+    {
+      "path": "books/vol2/chapters/ep018.json",
+      "sha256": "81751a4c749531e8b540e2a4ec14d2ec2c5827f0d7073367d6077678ab57cb72",
+      "size": 52614,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep018"
+    },
+    {
+      "path": "books/vol2/chapters/ep019.json",
+      "sha256": "99e01589a8f305c1fb4bec0d23601073474d42838bad77e68f8a04996f49dda3",
+      "size": 55904,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep019"
+    },
+    {
+      "path": "books/vol2/chapters/ep020.json",
+      "sha256": "5c137387e28da30655bd2e3ff3dea1c270463b4cd040c23efd5defb68143050f",
+      "size": 49168,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep020"
+    },
+    {
+      "path": "books/vol2/meta.json",
+      "sha256": "084abafecedc0fd2fcc5e260afb0ac97a57c7588a8843f1dc088ac6aeac25969",
+      "size": 3445,
+      "kind": "meta",
+      "volume": 2
+    },
+    {
+      "path": "assets/vol3/cover.jpg",
+      "sha256": "61f07ba9ef3bce50ec68868f61cd6c0c41f6951339480e803f192432275d0baa",
+      "size": 738032,
+      "kind": "asset",
+      "volume": 3
+    },
+    {
+      "path": "books/vol3/chapters/ep021.json",
+      "sha256": "6e798bcc378be85819b3893690c56732e2e120ff690f54678b5d08281a202631",
+      "size": 57023,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep021"
+    },
+    {
+      "path": "books/vol3/chapters/ep022.json",
+      "sha256": "5c9f755eb9812ed8c4ea6c3389c6502f95b241c443f193de7cfce01e35dbf273",
+      "size": 52858,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep022"
+    },
+    {
+      "path": "books/vol3/chapters/ep023.json",
+      "sha256": "ad438322607f1fba87a51a83e103b4f988396a610d70f1e68104402b4a163b5b",
+      "size": 50557,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep023"
+    },
+    {
+      "path": "books/vol3/chapters/ep024.json",
+      "sha256": "b6ff6ed903c9fe7e4874890de6792c780993aab011603bbfc8074e4d0958cd13",
+      "size": 50436,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep024"
+    },
+    {
+      "path": "books/vol3/chapters/ep025.json",
+      "sha256": "053a2f92e312324174ab26f08511d6118d57bc9caa35786526c995ce02fff390",
+      "size": 38094,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep025"
+    },
+    {
+      "path": "books/vol3/chapters/ep026.json",
+      "sha256": "5e1fae5393082e246ede2d3bbe7bdbee2738ad1269f0318f8982adc6f023d7a2",
+      "size": 71135,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep026"
+    },
+    {
+      "path": "books/vol3/chapters/ep027.json",
+      "sha256": "6c85e328898273a386d8482c81e8b75f68094e79529e47ad9562a693e7ec61cd",
+      "size": 67701,
+      "kind": "chapter",
+      "volume": 3,
+      "chapter_id": "ep027"
+    },
+    {
+      "path": "books/vol3/meta.json",
+      "sha256": "f5ed3cf819f732baa70587f4134ca14ae2c4840e9d33173ec016d1260304ac52",
+      "size": 2728,
+      "kind": "meta",
+      "volume": 3
+    },
+    {
+      "path": "assets/vol4/cover.jpg",
+      "sha256": "3ae9e25a4986d2c6909be2ce322c211c8fe950c6d6ad711b51cf79bba396d340",
+      "size": 831546,
+      "kind": "asset",
+      "volume": 4
+    },
+    {
+      "path": "books/vol4/chapters/ep028.json",
+      "sha256": "e26d555ded2c84a337f622d86d214c4a8f755388c6c199b5754a4454a70d06ca",
+      "size": 45260,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep028"
+    },
+    {
+      "path": "books/vol4/chapters/ep029.json",
+      "sha256": "e3dcac1d7ad43bc92feafb1ce79567772c14ef71f390337fd92fcbf3b61c3b5e",
+      "size": 39781,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep029"
+    },
+    {
+      "path": "books/vol4/chapters/ep030.json",
+      "sha256": "8ed7bd778fb4288060a7d58ccdda9dbd18216eac0fa54bb509f275a619cf4053",
+      "size": 77738,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep030"
+    },
+    {
+      "path": "books/vol4/chapters/ep031.json",
+      "sha256": "d42b4c268fc33cf0eabf58834ed6fc44f0d80c405c1ce08b7b1cffaa3706645f",
+      "size": 56045,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep031"
+    },
+    {
+      "path": "books/vol4/chapters/ep032.json",
+      "sha256": "6c0cb0d76ecae57a66d4724826f4d350b0f1759b4365a6e7025c9486144cc2b4",
+      "size": 45459,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep032"
+    },
+    {
+      "path": "books/vol4/chapters/ep033.json",
+      "sha256": "591b03a111309d0d71d902ebea8e7c43cb97b4fcf32c56edd219cff215033d83",
+      "size": 51750,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep033"
+    },
+    {
+      "path": "books/vol4/chapters/ep034.json",
+      "sha256": "a8e3dd5be1715578daf7c02c3d279d046d4ba61ba083716abd57a309605b88f8",
+      "size": 44211,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep034"
+    },
+    {
+      "path": "books/vol4/chapters/ep035.json",
+      "sha256": "019088c7723a6e8a19a6b2149cd490d9953ad3d5675b1984eeed271cee157264",
+      "size": 80628,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep035"
+    },
+    {
+      "path": "books/vol4/chapters/ep036.json",
+      "sha256": "5892723ea0245e5eb304aacfab7aa7e5258db1edd344ecc412280df4dd148aec",
+      "size": 40930,
+      "kind": "chapter",
+      "volume": 4,
+      "chapter_id": "ep036"
+    },
+    {
+      "path": "books/vol4/meta.json",
+      "sha256": "68c4f8c89f479b34e7a4a9a2030f5f77e054e3e81e920eb666ffba337d1c81ea",
+      "size": 3374,
+      "kind": "meta",
+      "volume": 4
+    },
+    {
+      "path": "assets/vol5/cover.jpg",
+      "sha256": "7a30d203a9c1924e327fc92b9c30be455776891cbd770be4dc536b4ffb761672",
+      "size": 798842,
+      "kind": "asset",
+      "volume": 5
+    },
+    {
+      "path": "books/vol5/chapters/ep037.json",
+      "sha256": "0b7409c3711e3c64abc88fae0e8bca956ccb97d28dc17d336914bf8171d97df2",
+      "size": 46437,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep037"
+    },
+    {
+      "path": "books/vol5/chapters/ep038.json",
+      "sha256": "f4394f6c97628210c384d5297797f7bd9148d47027de5261a7210e31d7625a6b",
+      "size": 57924,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep038"
+    },
+    {
+      "path": "books/vol5/chapters/ep039.json",
+      "sha256": "808c2bd907a04976ec2f6db5a775eb344b00bb96859e83744d22649e6d08482e",
+      "size": 39584,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep039"
+    },
+    {
+      "path": "books/vol5/chapters/ep040.json",
+      "sha256": "6ab7fcf3186e66616e6d69f962e73daa2b80f9b9c77fa7f0c7768d7696ae1647",
+      "size": 44359,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep040"
+    },
+    {
+      "path": "books/vol5/chapters/ep041.json",
+      "sha256": "14fdacba73332aec7d59ebfb066be7d4758cab601481a78211de0c0b55b34812",
+      "size": 38918,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep041"
+    },
+    {
+      "path": "books/vol5/chapters/ep042.json",
+      "sha256": "af9327ca1ace0c374030b2da44ca1cbb82f4825b1f16303340b77081826f0c8b",
+      "size": 55968,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep042"
+    },
+    {
+      "path": "books/vol5/chapters/ep043.json",
+      "sha256": "3125a6b6ae7fbbf9413da5c19dd18e5db1a71e1f39ef420ef5ffe845477d5edb",
+      "size": 34456,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep043"
+    },
+    {
+      "path": "books/vol5/chapters/ep044.json",
+      "sha256": "b838ec4cf91951c866e5a7dcb2738f7ac2c4ed465a1442ddf35f470c2cf6f225",
+      "size": 66331,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep044"
+    },
+    {
+      "path": "books/vol5/chapters/ep045.json",
+      "sha256": "08996dadb038bdfdd5345897bedbcc25a242099437fdbdbc7852d63c224e49a2",
+      "size": 64246,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep045"
+    },
+    {
+      "path": "books/vol5/chapters/ep046.json",
+      "sha256": "e36e861a61e31ffaee38364ba2912a9d489df1e9f729eb932996d05939cef348",
+      "size": 73974,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep046"
+    },
+    {
+      "path": "books/vol5/chapters/ep047.json",
+      "sha256": "091499ece835ab93f229b0a417e277fddec924ea92ada04964b927c28a244ee6",
+      "size": 102664,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep047"
+    },
+    {
+      "path": "books/vol5/chapters/ep048.json",
+      "sha256": "8be919ee7891e1c87c1df44c548f5115632d1425652ab5e092ded14f9d3d488a",
+      "size": 143952,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep048"
+    },
+    {
+      "path": "books/vol5/chapters/ep049.json",
+      "sha256": "82465685a642e78d46f6ad26a0a786d8ca2b8cdec9a54adc8eb050182abf1f16",
+      "size": 58004,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep049"
+    },
+    {
+      "path": "books/vol5/chapters/ep050.json",
+      "sha256": "e40eceb40f28639c605e7f3faf36b9faf6d72115148a4282eca04864e7bcfb6e",
+      "size": 37552,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep050"
+    },
+    {
+      "path": "books/vol5/chapters/ep051.json",
+      "sha256": "ec986d9c28c2872ca402b09f5d84f3f9209fb1e818b15e8169a3efdce6e04725",
+      "size": 40001,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep051"
+    },
+    {
+      "path": "books/vol5/chapters/ep052.json",
+      "sha256": "9af153dbe3f65fac1109ba6bd664fce55f8092f7886b7d21ea7e1c1afe56c291",
+      "size": 52673,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep052"
+    },
+    {
+      "path": "books/vol5/chapters/ep053.json",
+      "sha256": "7afda7493bead0f896000e6e719aeb95faae196f458dc167d1dc7a7850fb2f5d",
+      "size": 62493,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep053"
+    },
+    {
+      "path": "books/vol5/chapters/ep054.json",
+      "sha256": "0ea4451b38d22650d619abf030051fa5a7c0c0771cbb6a433da4b31ba814c9ef",
+      "size": 49084,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep054"
+    },
+    {
+      "path": "books/vol5/chapters/ep055.json",
+      "sha256": "f54ff7984e8f4809e77d26094bef3359fad180c099467b02372b4fa801b70c87",
+      "size": 82230,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep055"
+    },
+    {
+      "path": "books/vol5/chapters/ep056.json",
+      "sha256": "ba8b1b2ab30b8cf4bf96fb228b5cac200c5380ad850408a210fa75003244c4a1",
+      "size": 127107,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep056"
+    },
+    {
+      "path": "books/vol5/chapters/ep057.json",
+      "sha256": "8ac3fbe2e8a8aea76d74435aa53130218901260ba7ff0466c4dbf967eb875923",
+      "size": 34946,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep057"
+    },
+    {
+      "path": "books/vol5/chapters/ep058.json",
+      "sha256": "07ce556fc20d9b9bcf09bf17b4eb1faef3f69fc83fb309ef94089c1353af0d5c",
+      "size": 87803,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep058"
+    },
+    {
+      "path": "books/vol5/chapters/ep059.json",
+      "sha256": "303b81975520a518e109823062189ee13570e236033cc2770cbf5d85ebc4ee07",
+      "size": 35106,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep059"
+    },
+    {
+      "path": "books/vol5/chapters/ep060.json",
+      "sha256": "e7858ac88cbd30e77dd70bd23444bb19613f1306a50d8440f50262765137c578",
+      "size": 51104,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep060"
+    },
+    {
+      "path": "books/vol5/chapters/ep061.json",
+      "sha256": "1209b42a5354ad3de1f2b1b8abd87f24a6ed7eece9a4fd0a4f05397e6af4caef",
+      "size": 42483,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep061"
+    },
+    {
+      "path": "books/vol5/chapters/ep062.json",
+      "sha256": "6ba1223ea21ff0032e706baf9a41c7bc8627b82ca4f3e943ef32acb5e0c229df",
+      "size": 42487,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep062"
+    },
+    {
+      "path": "books/vol5/chapters/ep063.json",
+      "sha256": "1fc7b077e3ecda8ff933fc1cd3920b2142d4be7adaf3ca1ad8b288b216e12f11",
+      "size": 104919,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep063"
+    },
+    {
+      "path": "books/vol5/chapters/ep064.json",
+      "sha256": "5c3a7012c0abc6595b2e3bff521fd614b8477d0b400d4206f02335c626da7d2a",
+      "size": 47951,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep064"
+    },
+    {
+      "path": "books/vol5/chapters/ep065.json",
+      "sha256": "d74982ac42ceb2172a04611670bf954c6489d608e14f146d7b40bcfb161ee189",
+      "size": 48394,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep065"
+    },
+    {
+      "path": "books/vol5/chapters/ep066.json",
+      "sha256": "ad46c18fbf6efa97cef243653fc24996702e089a3ad1cf27e5600a886d590ffc",
+      "size": 66729,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep066"
+    },
+    {
+      "path": "books/vol5/chapters/ep067.json",
+      "sha256": "f292cfe6def51221bf84582271588dd215533d188cb50805da97c26c3f62c650",
+      "size": 62514,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep067"
+    },
+    {
+      "path": "books/vol5/chapters/ep068.json",
+      "sha256": "e9f43b4d5f65f94b96c4fd3997f8b431ef4fa5c1b4cb8a89b6bcb95a950c1136",
+      "size": 57860,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep068"
+    },
+    {
+      "path": "books/vol5/chapters/ep069.json",
+      "sha256": "ca1ff9ce1487262c5c2a6304ffac5281cd0bc9b796d62941114a45cd40479d60",
+      "size": 39522,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep069"
+    },
+    {
+      "path": "books/vol5/chapters/ep070.json",
+      "sha256": "7227f1df6f8bdd32224b9272659844b3620474c582057d911d439961b746d5ae",
+      "size": 41306,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep070"
+    },
+    {
+      "path": "books/vol5/chapters/ep071.json",
+      "sha256": "cbe1b84aa62eb64e376fa54d49206772ee5323f668f6f5b6ca3f723e4468b427",
+      "size": 56048,
+      "kind": "chapter",
+      "volume": 5,
+      "chapter_id": "ep071"
+    },
+    {
+      "path": "books/vol5/meta.json",
+      "sha256": "9613f9c6bb90953596befbe1cc9de46587723efbd854aa1f5ca444c74d1df2c6",
+      "size": 10381,
+      "kind": "meta",
+      "volume": 5
+    },
+    {
+      "path": "assets/vol6/cover.jpg",
+      "sha256": "45a483e1a94623208a7f7075d303ec14c35e282f93ce53d83ba0bdfa1c285fd3",
+      "size": 765109,
+      "kind": "asset",
+      "volume": 6
+    },
+    {
+      "path": "books/vol6/chapters/ep072.json",
+      "sha256": "f27bb03befb744494ed8f9ce9efd7bc8b0e8661f76e6740fb52e056f3062a608",
+      "size": 66660,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep072"
+    },
+    {
+      "path": "books/vol6/chapters/ep073.json",
+      "sha256": "11329ca00edd71505b09edbcf599e3eb156b1272b831453f4d24b90df645be52",
+      "size": 71430,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep073"
+    },
+    {
+      "path": "books/vol6/chapters/ep074.json",
+      "sha256": "ef34cab7a8caf9306aeb26d0abd93306ce886f19e68cc3b0464c7c8c27abadba",
+      "size": 57671,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep074"
+    },
+    {
+      "path": "books/vol6/chapters/ep075.json",
+      "sha256": "2296e157ba3ccd0bc80496dd4caa8bb7e3db221e5a1bb475ae0a0295c34b5f84",
+      "size": 56376,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep075"
+    },
+    {
+      "path": "books/vol6/chapters/ep076.json",
+      "sha256": "e00bbcae829540c45f3aae9b94ac4c2b435343ae80cb6056971e1e1609437472",
+      "size": 23943,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep076"
+    },
+    {
+      "path": "books/vol6/chapters/ep077.json",
+      "sha256": "e89eb84bb38a40c3dba0ae21318fb3e3cd0379f7135958efb5234ca91fade613",
+      "size": 42193,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep077"
+    },
+    {
+      "path": "books/vol6/chapters/ep078.json",
+      "sha256": "8d396e1da4fe3abdfb1c591f919c683774d22fe573fe4f7c026aa477f49d32d4",
+      "size": 40646,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep078"
+    },
+    {
+      "path": "books/vol6/chapters/ep079.json",
+      "sha256": "f3a06c10d0740f3b4b40cc6392bb2b8f6d0cb63be77bfde0f43f4283b029e018",
+      "size": 48288,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep079"
+    },
+    {
+      "path": "books/vol6/chapters/ep080.json",
+      "sha256": "4849a9a29303cc6f941cbce8739fd7e5272d570ba23988c74f1dab3b6fdd1279",
+      "size": 36013,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep080"
+    },
+    {
+      "path": "books/vol6/chapters/ep081.json",
+      "sha256": "b15b61db1eedaf54ac1f2120aeba35021ca4927d4fc1469b01a74dc1a519702c",
+      "size": 33322,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep081"
+    },
+    {
+      "path": "books/vol6/chapters/ep082.json",
+      "sha256": "dedc242b81069543a86d23002b1aa06405beb3f19ed3bb9e62160ede9802e67e",
+      "size": 78017,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep082"
+    },
+    {
+      "path": "books/vol6/chapters/ep083.json",
+      "sha256": "2e7657a72b905bad34500df640738b8db51bf40a928e727eda84ad76dff41ced",
+      "size": 51824,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep083"
+    },
+    {
+      "path": "books/vol6/chapters/ep084.json",
+      "sha256": "f3567e83344aed641ad48c5da80c27bc6d33596d962cef44e49e0aca1b6da065",
+      "size": 30184,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep084"
+    },
+    {
+      "path": "books/vol6/chapters/ep085.json",
+      "sha256": "35d09e8522e4065f0a03a6eb3f8071ab2e84793c7ec6be06cb00b380f6ea43d4",
+      "size": 38681,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep085"
+    },
+    {
+      "path": "books/vol6/chapters/ep086.json",
+      "sha256": "4027247ec5c23dbbc00b096052c8ddc886259c8139e17a7691ed1c2c21d55743",
+      "size": 33493,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep086"
+    },
+    {
+      "path": "books/vol6/chapters/ep087.json",
+      "sha256": "fdfb06fd9e82ac1db60fe184421642b6e240d2b7e3fe71cf970aaca735f536ac",
+      "size": 68282,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep087"
+    },
+    {
+      "path": "books/vol6/chapters/ep088.json",
+      "sha256": "8ec665d3b8c5603e190d6e8fea9ad80972fb4144a86163fff4017cad3095b54f",
+      "size": 45357,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep088"
+    },
+    {
+      "path": "books/vol6/chapters/ep089.json",
+      "sha256": "6f0400ee75adf7a0a2d5c7bad32d7a02d1c1aaa57c0940ce2d7389dd21acb2b6",
+      "size": 43498,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep089"
+    },
+    {
+      "path": "books/vol6/chapters/ep090.json",
+      "sha256": "fcdc2306fdc4ae00b6420acf0945e0e05fc697130e05ddb9569406eeb8479685",
+      "size": 36587,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep090"
+    },
+    {
+      "path": "books/vol6/chapters/ep091.json",
+      "sha256": "17539b9e71cdaaf95a6413b2a7213d72c607d69344ce51046f222b07f8973e1f",
+      "size": 45371,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep091"
+    },
+    {
+      "path": "books/vol6/chapters/ep092.json",
+      "sha256": "94a11ba73af0b2cce8e4300b20338a79bdeac8e9123e5b681e844c468dd6ee03",
+      "size": 46488,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep092"
+    },
+    {
+      "path": "books/vol6/chapters/ep093.json",
+      "sha256": "daedea20a800b9201d4fc8d5f20251d05d6a335bea232d734e0ab709ef6c6d48",
+      "size": 40751,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep093"
+    },
+    {
+      "path": "books/vol6/chapters/ep094.json",
+      "sha256": "761d901db47725d0120cfa5637b18b06afd06acfd48dac744f6453f4433796d8",
+      "size": 27893,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep094"
+    },
+    {
+      "path": "books/vol6/chapters/ep095.json",
+      "sha256": "d0d1ba3b9d00d6e926ec955a3fc1bb1cbb641345c99c92ef2f642862c888623e",
+      "size": 31545,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep095"
+    },
+    {
+      "path": "books/vol6/chapters/ep096.json",
+      "sha256": "ed0235d373c1d981eeaafe0b5967ab86f5fd1b830f366c9f43f793fbc50d36e6",
+      "size": 48141,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep096"
+    },
+    {
+      "path": "books/vol6/chapters/ep097.json",
+      "sha256": "c5b7f21f31e15b476a3da2361bcd17e762bd2a6e828a599ce40a7376cddaf53a",
+      "size": 47052,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep097"
+    },
+    {
+      "path": "books/vol6/chapters/ep098.json",
+      "sha256": "8af1a8f0061bc2b441291a5f301a1b7de979b0529439a08d7bc8282712595ea0",
+      "size": 55183,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep098"
+    },
+    {
+      "path": "books/vol6/chapters/ep099.json",
+      "sha256": "018ff9589f962933e04ad81addef3ee117be3df8a50c99a9daf6a0edcad2c73c",
+      "size": 57007,
+      "kind": "chapter",
+      "volume": 6,
+      "chapter_id": "ep099"
+    },
+    {
+      "path": "books/vol6/meta.json",
+      "sha256": "74697632b173d7123763bc86b52a3437d5490783808d5c69cc8a9137005766c0",
+      "size": 9490,
+      "kind": "meta",
+      "volume": 6
+    }
+  ],
+  "encrypted": "CHMR2",
+  "owner_verifier": "Q0hNVjEBh3TdWXsESYsiGKnGnI9XiduvNn8Vto4HhLVUGRZOez3JPL1S0HCsg5PMXWuCPXOlXgJYFNuPeHH8en4uNKe3DPc="
+}
